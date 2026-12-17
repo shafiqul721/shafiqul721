@@ -81,7 +81,7 @@ A university capstone project focused on fire protection products and services.
 
 ## 🤝 Connect With Me
 
-- **GitHub:** [@shafiqul721](https://github.com/shafiqul721)
+- **Linkedin** [@shafiqul](linkedin.com/in/shafiqul-tech)
 
 I'm always interested in learning, building projects, and connecting with fellow developers.
 
