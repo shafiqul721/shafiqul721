@@ -1,6 +1,6 @@
 # Hi, I'm Shafiqul Islam Shuvo 👋
 
-### Software Engineer | Computer Science Student
+### Computer Science Student | Web Devoloper 
 
 I'm a Computer Science student passionate about building practical web applications and solving real-world problems through technology.
 
